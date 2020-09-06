@@ -56,4 +56,4 @@ List<Player> viewers = ... // List of players < new ArrayList<>(Bukkit.getOnline
 SimpleHologramsAPI.registerViewers("Hologram Name", viewers); // you can provide the list or 
 SimpleHologramsAPI.registerViewers("Hologram Name", viewer1, viewer2, viewer3...); // you can add each viewer manually.
 ```
-Go to [advanced tutorial](Editing,-Removing-holograms) (editing and removing holograms)
+Go to the [advanced tutorial](Editing,-Removing-holograms) (editing and removing holograms)
