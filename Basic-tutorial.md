@@ -11,7 +11,7 @@ If you use depend instead of softdepend, users will see an error in console on s
 
 Example how to check if the plugin is enabled (if the plugin is required).
 
-`
+```java
 @Override
 public void onEnable() {
 	if (!Bukkit.getPluginManager().isPluginEnabled("SimpleHolograms")) {
@@ -21,11 +21,11 @@ public void onEnable() {
 	}
 	// ...
 }
-`
+```
 How to check if the plugin is enabled but not required.
-`
+```java
 public void onEnable() {
        useSimpleHolograms = Bukkit.getPluginManager().isPluginEnabled("SimpleHolograms")
 	// ...
 }
-`
+```
