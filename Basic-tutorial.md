@@ -6,7 +6,9 @@ Download the latest plugin version from SpigotMC.
 # 2. Check if the plugin is enabled
 To use the API you must make sure that plugin is enabled before you access its API. You can add softdepend/depend in your plugins plugin.yml, and check if the plugin is enabled in onEnable() function.
 
-`softdepend: [SimpleHolograms]`
+```yaml
+softdepend: [SimpleHolograms]
+```
 
 If you use depend instead of softdepend, users will see an error in console on startup if SimpleHolograms isn't enabled.
 
